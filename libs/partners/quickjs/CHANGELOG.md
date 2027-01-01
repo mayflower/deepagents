@@ -98,6 +98,16 @@
 
 * **quickjs:** release: 0.1.1 ([#3255](https://github.com/mayflower/deepagents/issues/3255)) ([8125f71](https://github.com/mayflower/deepagents/commit/8125f71a6ffd40b75a25c017e2b255eeb3be48a6))
 
+### Dependencies
+
+- Added `bsdiff4` `>=1.3.0`
+- `deepagents`: `any version` → `>=0.7.58,<0.8.0`
+- Added `langchain` `>=1.7.1,<2.0.0`
+- Added `langchain-core` `>=1.9.8,<2.0.0`
+- Added `langgraph` `>=1.3.6,<2.0.0`
+- Removed `quickjs`
+- Added `quickjs-rs` `>=0.3.0,<0.4.0`
+
 ## [0.4.3](https://github.com/langchain-ai/deepagents/compare/langchain-quickjs==0.4.2...langchain-quickjs==0.4.3) (2026-12-17)
 
 ### Bug Fixes
