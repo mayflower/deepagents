@@ -17,6 +17,10 @@
 * **runloop:** require deepagents 0.7.x ([#5149](https://github.com/mayflower/deepagents/issues/5149)) ([ea09982](https://github.com/mayflower/deepagents/commit/ea099822621cc92e4e10e6dc254f474f607213db))
 * **sdk:** guard timeout forwarding for older backend packages ([#1461](https://github.com/mayflower/deepagents/issues/1461)) ([5fb4450](https://github.com/mayflower/deepagents/commit/5fb44505dd327fe88e8db6f3155cb442524b0788))
 
+### Dependencies
+
+- `deepagents`: `>=0.4.3` → `>=0.7.58,<0.8.0`
+
 ## [0.0.8](https://github.com/langchain-ai/deepagents/compare/langchain-runloop==0.0.7...langchain-runloop==0.0.8) (2026-12-12)
 
 ### Bug Fixes
