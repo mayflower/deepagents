@@ -18,6 +18,11 @@
 * **modal:** require deepagents 0.7.x ([#5148](https://github.com/mayflower/deepagents/issues/5148)) ([ad6d1a3](https://github.com/mayflower/deepagents/commit/ad6d1a3547b5c0f9efc40ee5591c1a54b99652f4))
 * **sdk:** guard timeout forwarding for older backend packages ([#1461](https://github.com/mayflower/deepagents/issues/1461)) ([5fb4450](https://github.com/mayflower/deepagents/commit/5fb44505dd327fe88e8db6f3155cb442524b0788))
 
+### Dependencies
+
+- `deepagents`: `>=0.4.3` → `>=0.7.58,<0.8.0`
+- `modal`: `any version` → `>=1.5.3`
+
 ## [0.0.9](https://github.com/langchain-ai/deepagents/compare/langchain-modal==0.0.8...langchain-modal==0.0.9) (2026-12-12)
 
 ### Bug Fixes
