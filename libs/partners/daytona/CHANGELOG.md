@@ -20,6 +20,11 @@
 * **daytona:** require deepagents 0.7.x ([#5147](https://github.com/mayflower/deepagents/issues/5147)) ([e326721](https://github.com/mayflower/deepagents/commit/e326721d2de3bdcb01843f4bd1ef2165aefd9a7f))
 * **sdk:** guard timeout forwarding for older backend packages ([#1461](https://github.com/mayflower/deepagents/issues/1461)) ([5fb4450](https://github.com/mayflower/deepagents/commit/5fb44505dd327fe88e8db6f3155cb442524b0788))
 
+### Dependencies
+
+- `daytona`: `any version` → `>=0.197.0,<1`
+- `deepagents`: `>=0.4.10,<0.5` → `>=0.7.58,<0.8.0`
+
 ## [0.0.10](https://github.com/langchain-ai/deepagents/compare/langchain-daytona==0.0.9...langchain-daytona==0.0.10) (2026-12-12)
 
 ### Bug Fixes
