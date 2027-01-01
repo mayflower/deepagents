@@ -44,6 +44,13 @@
 * import rules ([#763](https://github.com/mayflower/deepagents/issues/763)) ([2c54297](https://github.com/mayflower/deepagents/commit/2c54297054ae68b2a98673d2f58d44652815467b))
 * **sdk,acp,harbor:** don't allow relative imports ([#882](https://github.com/mayflower/deepagents/issues/882)) ([acc8e3d](https://github.com/mayflower/deepagents/commit/acc8e3ddc496c106c833b667833c4a91f28db86e))
 
+### Dependencies
+
+- Python: `>=3.11` → `>=3.11,<4.0`
+- `agent-client-protocol`: `>=0.8.0` → `>=1.0.0,<2.0.0`
+- `deepagents`: `any version` → `>=0.7.58`
+- Other minimum version raised: `python-dotenv` 1.2.1 → 1.2.2.
+
 ## [0.1.1](https://github.com/langchain-ai/deepagents/compare/deepagents-acp==0.1.0...deepagents-acp==0.1.1) (2026-12-11)
 
 ### Bug Fixes
